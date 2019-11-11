@@ -1,1 +1,0 @@
-/Users/leananeyman/Documents/Leana Sterlina/AD+C/Lucy's Hands.png
